@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cl.duoc.veterinaria.RepositorioClinicaTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-30T23:28:46.873Z" hostname="Mac-mini-de-cristian.local" time="0.112">
+  <properties/>
+  <testcase name="catalogo carga sin crear registros()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.087"/>
+  <testcase name="dueños repetidos no cambian conteo ni ultimo cliente()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.003"/>
+  <testcase name="producto rechaza precios negativos y decimales no monetarios()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.001"/>
+  <testcase name="cotizacion es independiente y no produce consultas()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.0"/>
+  <testcase name="atencion avanza hasta finalizada sin duplicar consultas()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.003"/>
+  <testcase name="consulta invalida no incrementa pedidos()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.004"/>
+  <testcase name="correo compartido con otros datos no sustituye dueño existente()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.001"/>
+  <testcase name="consulta vincula mascota dueño y servicios con costo correcto()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.001"/>
+  <testcase name="mascota requiere dueño y edad valida sin dejar registros parciales()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.003"/>
+  <testcase name="ficha duplicada no se registra dos veces()" classname="cl.duoc.veterinaria.RepositorioClinicaTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

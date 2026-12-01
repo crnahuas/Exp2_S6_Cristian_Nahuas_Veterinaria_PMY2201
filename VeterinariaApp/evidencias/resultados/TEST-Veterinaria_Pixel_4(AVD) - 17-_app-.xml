@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="cl.duoc.veterinaria.ClinicaFlujoTest" tests="10" failures="0" errors="0" skipped="0" time="190.272" timestamp="2026-12-01T01:46:53" hostname="localhost">
+  <properties>
+    <property name="device" value="Veterinaria_Pixel_4(AVD) - 17" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="calendarioConfirmaCancelaYConservaElFormularioAlRecrear" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="40.403" />
+  <testcase name="cargaInicialTerminaConResumenVacio" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="6.716" />
+  <testcase name="erroresDeMascotaYConsultaSeMuestranJuntoALosCampos" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="28.327" />
+  <testcase name="cancelarConsultaNoIncrementaElResumen" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="19.75" />
+  <testcase name="dueñosMascotasYConsultasSeActualizanYConservanAlRotar" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="58.901" />
+  <testcase name="menuSuperiorNavegaYCierraSinDuplicarPantallas" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="6.537" />
+  <testcase name="transicionConservaLaSalidaHastaTerminarYPresentaElDestino" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="5.052" />
+  <testcase name="formulariosInvalidosNoRegistranDatos" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="11.224" />
+  <testcase name="progresoDelResumenSeOcultaYConservaRegistrosAlRecrear" classname="cl.duoc.veterinaria.ClinicaFlujoTest" time="8.23" />
+  <testcase name="indicadoresSeMuestranDuranteLaCargaYDesaparecenAlTerminar" classname="cl.duoc.veterinaria.ProgresoCargaTest" time="2.959" />
+</testsuite>

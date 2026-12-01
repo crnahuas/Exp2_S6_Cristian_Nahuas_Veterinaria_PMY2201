@@ -1,0 +1,7 @@
+.idea/
+.vscode/
+.github/modernize/
+.DS_Store
+material/
+entrega/
+**/bin/

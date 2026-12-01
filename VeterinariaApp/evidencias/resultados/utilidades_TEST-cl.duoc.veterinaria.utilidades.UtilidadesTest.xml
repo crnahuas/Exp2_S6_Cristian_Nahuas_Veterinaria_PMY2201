@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cl.duoc.veterinaria.utilidades.UtilidadesTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-30T23:28:45.618Z" hostname="Mac-mini-de-cristian.local" time="0.044">
+  <properties/>
+  <testcase name="errores informan sin detalles internos()" classname="cl.duoc.veterinaria.utilidades.UtilidadesTest" time="0.012"/>
+  <testcase name="edad admite crias y rechaza valores imposibles()" classname="cl.duoc.veterinaria.utilidades.UtilidadesTest" time="0.02"/>
+  <testcase name="fecha respeta calendario y formato()" classname="cl.duoc.veterinaria.utilidades.UtilidadesTest" time="0.004"/>
+  <testcase name="correo rechaza entradas incompletas()" classname="cl.duoc.veterinaria.utilidades.UtilidadesTest" time="0.001"/>
+  <testcase name="precio muestra moneda chilena()" classname="cl.duoc.veterinaria.utilidades.UtilidadesTest" time="0.002"/>
+  <testcase name="telefono admite formato chileno y rechaza letras()" classname="cl.duoc.veterinaria.utilidades.UtilidadesTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

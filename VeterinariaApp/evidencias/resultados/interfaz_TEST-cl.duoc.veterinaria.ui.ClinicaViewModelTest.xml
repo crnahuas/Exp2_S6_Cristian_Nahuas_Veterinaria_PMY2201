@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cl.duoc.veterinaria.ui.ClinicaViewModelTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-01T01:14:56.199Z" hostname="Mac-mini-de-cristian.local" time="0.022">
+  <properties/>
+  <testcase name="consultaInvalidaIdentificaFechaMotivoYServicios" classname="cl.duoc.veterinaria.ui.ClinicaViewModelTest" time="0.018"/>
+  <testcase name="referenciasInexistentesSeIndicanEnLosSelectores" classname="cl.duoc.veterinaria.ui.ClinicaViewModelTest" time="0.001"/>
+  <testcase name="mascotaInvalidaIdentificaNombreRazaYEdad" classname="cl.duoc.veterinaria.ui.ClinicaViewModelTest" time="0.001"/>
+  <testcase name="correoDuplicadoSeAsociaAlCampoYNoCambiaResumen" classname="cl.duoc.veterinaria.ui.ClinicaViewModelTest" time="0.0"/>
+  <testcase name="duenoInvalidoMuestraTodosLosCamposSinGuardar" classname="cl.duoc.veterinaria.ui.ClinicaViewModelTest" time="0.001"/>
+  <testcase name="mascotaDuplicadaIdentificaElNombreSinCrearOtraFicha" classname="cl.duoc.veterinaria.ui.ClinicaViewModelTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
